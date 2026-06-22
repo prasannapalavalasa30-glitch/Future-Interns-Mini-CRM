@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini CRM Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <h2>Mini CRM</h2>
+
+        <ul>
+            <li>🏠 Dashboard</li>
+            <li>👥 Members</li>
+            <li>📊 Leads</li>
+            <li>📅 Tasks</li>
+        </ul>
+
+    </div>
+
+
+    <!-- Main Content -->
+
+    <div class="main">
+
+        <div class="topbar">
+
+            <h1>Customer Dashboard</h1>
+
+            <button onclick="darkMode()">
+                🌙 Dark Mode
+            </button>
+
+        </div>
+
+
+        <!-- Dashboard Cards -->
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Total Members</h3>
+                <p id="total">0</p>
+            </div>
+
+            <div class="card">
+                <h3>New Leads</h3>
+                <p id="leads">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Contacted</h3>
+                <p id="contacted">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Converted</h3>
+                <p id="deals">0</p>
+            </div>
+
+        </div>
+
+
+        <!-- Add Customer Form -->
+
+        <div class="form">
+
+            <h2>Add New Member</h2>
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Customer Name">
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email Address">
+
+            <input
+                type="text"
+                id="phone"
+                placeholder="Phone Number">
+
+            <input
+                type="text"
+                id="company"
+                placeholder="Company Name">
+
+
+            <select id="status">
+
+                <option value="New">New</option>
+
+                <option value="Contacted">
+                    Contacted
+                </option>
+
+                <option value="Converted">
+                    Converted
+                </option>
+
+            </select>
+
+            <button onclick="addCustomer()">
+                ➕ Add Member
+            </button>
+
+        </div>
+
+
+        <!-- Search -->
+
+        <input
+            type="text"
+            id="search"
+            onkeyup="searchCustomer()"
+            placeholder="🔍 Search by Name, Email or Company">
+
+
+        <!-- Customer Cards -->
+
+        <div id="customers"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
